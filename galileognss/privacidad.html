@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad — GalileoGNSS</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:24px 20px 48px;line-height:1.55;color:#17202a;background:#fff}
+h1{font-size:1.6rem;line-height:1.25} h2{font-size:1.15rem;margin-top:1.8em}
+a{color:#0b57d0} .fecha{color:#5f6b7a}
+@media (prefers-color-scheme:dark){body{background:#111418;color:#e8edf2}.fecha{color:#a7b0bc}a{color:#8ab4f8}}
+</style>
+</head>
+<body>
+<h1>Política de privacidad — GalileoGNSS</h1>
+<p class="fecha">Última actualización: 14 de diciembre de 2026</p>
+<p>GalileoGNSS es una aplicación de visualización y autenticación de señales del sistema de navegación por satélite Galileo (servicio OSNMA). Esta política describe qué datos trata la aplicación.</p>
+
+<h2>Datos que trata la aplicación</h2>
+<ul>
+<li><strong>Ubicación precisa (GNSS)</strong>: la aplicación lee la posición y las medidas de los satélites Galileo que proporciona el dispositivo para mostrarlas en pantalla y verificar la autenticación OSNMA. La posición se procesa <strong>en el propio dispositivo</strong> y no se envía a ningún servidor del desarrollador.</li>
+<li><strong>Hora de red (NTP)</strong>: la aplicación consulta servidores públicos de hora para mostrar la hora UTC en pantalla y como reloj de reserva cuando no hay señal GNSS fresca. La verificación OSNMA usa la hora del propio sistema Galileo. Esas consultas no contienen datos personales ni de ubicación.</li>
+<li><strong>Mapa</strong>: la aplicación muestra un mapa de OpenStreetMap centrado en la posición del dispositivo. El servicio de teselas de OpenStreetMap recibe las peticiones de teselas necesarias para dibujar el mapa; esas peticiones identifican la zona del mapa mostrada, alrededor de la posición del dispositivo, según la política de privacidad de OpenStreetMap.</li>
+</ul>
+
+<h2>Datos que la aplicación no recoge</h2>
+<ul>
+<li>No crea cuentas de usuario ni pide registro.</li>
+<li>No incluye publicidad ni herramientas de analítica o seguimiento.</li>
+<li>No vende ni comparte datos personales con terceros, salvo el servicio de mapas descrito arriba.</li>
+<li>Los registros de diagnóstico OSNMA y las claves públicas importadas se guardan solo en el almacenamiento local del dispositivo y se eliminan al desinstalar la aplicación o al borrar sus datos.</li>
+</ul>
+
+<h2>Permisos</h2>
+<ul>
+<li><strong>Ubicación</strong>: necesaria para leer las medidas GNSS y mostrar la posición. Sin este permiso la aplicación no puede funcionar.</li>
+<li><strong>Internet</strong>: necesaria para la consulta de hora NTP y para las teselas del mapa.</li>
+<li><strong>Servicio en primer plano</strong>: permite seguir recibiendo y verificando señales OSNMA con la aplicación en segundo plano.</li>
+<li><strong>Notificaciones</strong>: necesaria para mostrar el aviso permanente del servicio en primer plano mientras escucha OSNMA.</li>
+</ul>
+
+<h2>Contacto</h2>
+<p>Para cualquier cuestión sobre esta política: <a href="mailto:vibesoftspain@gmail.com">vibesoftspain@gmail.com</a></p>
+
+<h2>Cambios</h2>
+<p>Si esta política cambia, la nueva versión se publicará en esta misma página con su fecha de actualización.</p>
+</body>
+</html>
